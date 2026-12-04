@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="ATM.Admin/ATM.Admin.csproj" />
+  <Project Path="ATM.Client/ATM.Client.csproj" />
+  <Project Path="ATM.Core/ATM.Core.csproj" />
+</Solution>
